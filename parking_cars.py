@@ -19,7 +19,7 @@ while ret:
 
     for spot in spots:
         x1, y1, w, h = spot
-        frame = cv2.rectangle(frame, (x1, y1), (x1+w, y1+h), (0, 0, 255), thickness=3)
+        frame = cv2.rectangle(frame, (x1, y1), (x1+w, y1+h), (0, 0, 255), thickness=1)
     cv2.imshow('frame', frame)
     if cv2.waitKey(25) & 0xff == ord('q'):
         break
